@@ -1,0 +1,13 @@
+ultralytics
+opencv-python
+pystray
+plyer
+pyttsx3
+PyYAML
+python-dotenv
+pillow
+pandas
+matplotlib
+seaborn
+pywin32
+pypiwin32

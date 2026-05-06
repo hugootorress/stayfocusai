@@ -1,0 +1,6 @@
+venv/
+.git/
+.vscode/
+data/
+*.png
+__pycache__/

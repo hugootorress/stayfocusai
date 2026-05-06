@@ -1,0 +1,19 @@
+settings:
+  camera_id: 0
+  process_every_n_frames: 6
+  detection_threshold: 0.5
+
+logic:
+  mobile_limit_seconds: 3
+  vocal_interval_seconds: 8
+
+paths:
+  log_file: "data/stats_productividad.csv"
+  model_path: "models/yolov8n.pt"
+  debug_folder: "data/debug_images" 
+
+messages:
+  alerts:
+    - "¡A trabajar, que te veo!"
+    - "Suelta el móvil, gandul."
+    - "Productividad detectada: 0%. ¡Mueve las manos!"
